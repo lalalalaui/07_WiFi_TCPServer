@@ -1,0 +1,22 @@
+idf_component_register(
+    SRCS
+        "main.c"
+        "APP/wifi_config.c"
+        "APP/room_state.c"
+        "APP/room_udp_client.c"
+    INCLUDE_DIRS
+        "."
+        "APP"
+    REQUIRES
+        BSP
+        json
+        driver
+        esp_driver_ledc
+        esp_event
+        esp_netif
+        esp_system
+        esp_timer
+        esp_wifi
+        freertos
+        lwip
+        nvs_flash)
